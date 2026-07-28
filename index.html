@@ -1,262 +1,297 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="shortcut icon" href="img/favicons/portfolio.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
-    <link href="https://use.fontawesome.com/releases/v5.7.2/css/all.css" rel="stylesheet" />
-    <link rel="stylesheet" href="./css/mdb.dark.min.css">
-    <link rel="stylesheet" href="./css/style.css">
-
-    <title>Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ciro Bozza</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
 </head>
-
 <body>
-    <!--Main Navigation-->
-    <header>
 
-        <!-- Navbar -->
-        <nav class="navbar navbar-expand-lg navbar-dark d-none d-lg-block" style="z-index: 2000;">
-            <div class="container-fluid">
-                <!-- Navbar brand -->
-                <a class="navbar-brand nav-link" target="_blank" href="#">
-                    { <span style="color: rgb(50, 144, 187)">ciro_bozza</span>[<span
-                        style="color: rgb(212, 133, 41)">dev</span>]
-                    }
-                </a>
+  <nav class="nav" role="navigation">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">CB</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Work</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <svg class="theme-icon sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          <svg class="theme-icon moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+        </button>
+        <button class="nav-toggle" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
 
-
-                <ul class="navbar-nav d-flex flex-row">
-                    <!-- Text -->
-                    <li class="nav-item me-3 me-lg-0">
-                        <a class="btn-light btn menutag button-link mx-2" href="#projects" rel="nofollow">Work
-                        </a>
-                    </li>
-                    <li class="nav-item me-3 me-lg-0">
-                        <a class="btn btn-dark menutag button-link mx-2" href="./assets/Ciro_Bozza_Resume.pdf" target="_blank">Resume
-                        </a>
-                    </li>
-                    <!-- Icons -->
-                    <li class="nav-item me-3 me-lg-0 mx-2">
-                        <a class="nav-link btn" href="https://www.linkedin.com/in/tony-bozza-0128b2232/" rel="nofollow" target="_blank">
-                            <i class="fab fa-linkedin-in"></i>
-                        </a>
-                    </li>
-                    <li class="nav-item me-3 me-lg-0">
-                        <a class="btn nav-link" href="https://github.com/toNy5oo?tab=repositories" rel="nofollow" target="_blank">
-                            <i class="fab fa-github"></i>
-                        </a>
-                    </li>
-                </ul>
-            </div>
-            </div>
-        </nav>
-        <!-- Navbar -->
-
-        <!-- Background image -->
-        <div id="intro" class="bg-image shadow-2-strong">
-            <div class="mask" style="background-color: rgba(0, 0, 0, 0.8);">
-                <div class="container d-flex align-items-center justify-content-center text-center h-100">
-                    <div class="text-white">
-                        <h1 class="mb-3">I welcome you, stranger_</h1>
-                        <h5 class="mb-4 fst-italic">"All I know is that I know nothing." - Socrates -</h5>
-                        <a class="btn btn-outline-light btn-lg m-2" href="#contact" role="button" rel="nofollow">Contact
-                            me</a>
-                        <a class="btn btn-outline-light btn-lg m-2" href="https://github.com/toNy5oo?tab=repositories" target="_blank" role="button">Check out my Github</a>
-                    </div>
-                </div>
-            </div>
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <p class="hero-label">Hi, my name is</p>
+        <h1 class="hero-name">Ciro Bozza</h1>
+        <h2 class="hero-title">I build things for the web</h2>
+        <p class="hero-desc">
+          Full-Stack Developer with 5+ years of experience crafting digital solutions.
+          I specialize in React, Node.js, and TypeScript — turning complex problems
+          into elegant, user-focused applications.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">View my work</a>
+          <a href="./assets/Ciro_Bozza_Resume.pdf" target="_blank" class="btn btn-outline">Resume</a>
+          <a href="#contact" class="btn btn-outline">Get in touch</a>
         </div>
-    </header>
-    <!--Main Navigation-->
-
-    <!--Main layout-->
-    <main class="mt-5">
-        <div class="container">
-            <!--Section: Myself-->
-            <section>
-                <div class="row">
-                    <div class="col-md-4 gx-5 my-auto text-center">
-                        <img src="./img/selfie.jpg" class="img-fluid selfie" style="height: 40vh; border-radius: 50%;" />
-                    </div>
-
-                    <div class="col-md-8 gx-5 my-auto text-center">
-                        <h4><strong>To be or not to be</strong></h4>
-                        <p class="text-muted">
-                            Being a web developer nowadays is a challenge more than ever. With technology improving daily, offering many different languages, frameworks, libraries and various tools of development, navigating this ocean of knowledge is not easy task.
-                        </p>
-                        <p><strong>What makes then a developer, a good one?</strong></p>
-                        <p class="text-muted">
-                            Problem solving forma mentis, good social and human skills, ability to acknowledge criticism in a constructive way, are some of the keys to be a great developer. Writing code is essential, but that can be done by many. Refining not only the way you code
-                            but as well the attitude towards your colleagues and the mindset towards learning new skills, would make a great asset for any company.
-                        </p>
-                        <p><strong>What do I bring to the table?</strong></p>
-                        <p class="text-muted">
-                            My focus in improving daily as a human being reflects on my passions and skills bringing me one step forward every day in everything I do.
-                        </p>
-                    </div>
-                </div>
-            </section>
-
-
-            <hr class="my-5" id="projects" />
-
-            <!--Section: Projects-->
-            <section class="text-center">
-                <h4 class="mb-5"><strong>Some of my work</strong></h4>
-
-                <div class="row align-items-end">
-                    <div class="col-lg-4 col-md-12 mb-4">
-                        <div class="card">
-                            <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
-                                <img src="./img/projects/chatty.PNG" class="img-fluid" />
-                                <div href="" target="_blank">
-                                    <div class="mask" style="background-color: rgba(251, 251, 251, 0.15);"></div>
-                                </div>
-                            </div>
-                            <div class="card-body">
-                                <h5 class="card-title">Chatty</h5>
-                                <p class="card-text">
-                                    A mobile Chat App built with React Native (& Expo) using the Gifted Chat library
-                                </p>
-                                <a class="btn btn-primary" style="background-color: #333333;" href="https://github.com/toNy5oo/chatty" role="button" target="_blank">
-                                    <i class="fab fa-github"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-4 col-md-6 mb-4">
-                        <div class="card">
-                            <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
-                                <img src="./img/projects/myFlix_API.PNG" class="img-fluid" />
-                                <a href="https://tony5oo.github.io/movie_api/" target="_blank">
-                                    <div class="mask" style="background-color: rgba(251, 251, 251, 0.15);"></div>
-                                </a>
-                            </div>
-                            <div class="card-body">
-                                <h5 class="card-title">Movie Database API</h5>
-                                <p class="card-text">
-                                    An API service built to perform CRUD operations on a MongoDB Database
-                                </p>
-                                <a class="btn btn-primary" style="background-color: #333333;" href="https://github.com/toNy5oo/movie_api" role="button" target="_blank">
-                                    <i class="fab fa-github"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-4 col-md-6 mb-4">
-                        <div class="card">
-                            <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
-                                <img src="./img/projects/meet.PNG" class="img-fluid" />
-                                <a href="https://tony5oo.github.io/meet/" target="_blank">
-                                    <div class="mask" style="background-color: rgba(251, 251, 251, 0.15);"></div>
-                                </a>
-                            </div>
-                            <div class="card-body">
-                                <h5 class="card-title">Meet App</h5>
-                                <p class="card-text">
-                                    A test-driven App featuring a list of events fetched from Google Calendar API
-                                </p>
-                                <a class="btn btn-primary" style="background-color: #333333;" href="https://github.com/toNy5oo/meet" role="button" target="_blank">
-                                    <i class="fab fa-github"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <a href="https://github.com/toNy5oo?tab=repositories" target="_blank"><button type="button"
-                        class="btn btn btn-outline-light mt-4 theme" data-mdb-ripple-color="dark">Check
-                        other projects on my Github</button></a>
-            </section>
-
-
-            <!--
-            Contact form section
-            -->
-            <hr class="my-5" />
-
-            <!-- Success message -->
-            <section class="mb-5 text-center" id="success">
-                <div class="d-flex justify-content-center">
-                    <div class="col-md-6 p-4 my-4">
-                        <p class="mb-4" id="message_status"></p>
-                        <button type="submit" class="btn btn-outline-light btn-block mb-4" id="new_message" data-mdb-ripple-color="light">Send another message</button>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Contact Form -->
-            <section class="mb-5" id="contact">
-                <h4 class="mb-5 text-center"><strong>Get in touch</strong></h4>
-
-                <div class="row d-flex justify-content-center">
-                    <div class="col-md-6">
-                        <form id="contact-form">
-                            <input type="hidden" name="contact_number">
-                            <!-- Name input -->
-                            <div class="form-outline mb-4">
-                                <input type="text" id="form_name" class="form-control" name="user_name" />
-                                <label class="form-label" for="form_name">Name</label>
-                            </div>
-
-                            <!-- Email input -->
-                            <div class="form-outline mb-4">
-                                <input type="email" id="form_email" class="form-control" name="user_email" />
-                                <label class="form-label" for="form_email">Email address</label>
-                            </div>
-
-                            <!-- Message input -->
-                            <div class="form-outline mb-4">
-                                <textarea class="form-control" id="form_message" rows="4" name="message"></textarea>
-                                <label class="form-label" for="form_message">Message</label>
-                            </div>
-
-                            <!-- Submit button -->
-                            <button type="submit" class="btn btn-outline-light btn-block mb-4" id="send_button">Send</button>
-                        </form>
-                    </div>
-                </div>
-            </section>
+        <div class="hero-social">
+          <a href="https://github.com/toNy5oo?tab=repositories" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12 24 5.37 18.63 0 12 0z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/ciro-bozza/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/tony5oo/" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
         </div>
-    </main>
-    <!--Main layout-->
+      </div>
+    </section>
 
-    <!--Footer-->
-    <footer class="bg-dark text-lg-start">
-        <hr class="m-0" />
-        <div class="text-center py-4 align-items-center">
-            <p>Follow me on social media</p>
-            <a href="https://www.instagram.com/tony5oo/" class="btn btn-outline-dark btn-floating m-1" role="button" rel="nofollow" target="_blank">
-                <i class="fab fa-instagram"></i>
-            </a>
-            <a href="https://www.facebook.com/tony5oo" class="btn btn-outline-dark btn-floating m-1" role="button" rel="nofollow" target="_blank">
-                <i class="fab fa-facebook-f"></i>
-            </a>
-            <a href="https://www.linkedin.com/in/tony-bozza-0128b2232/" class="btn btn-outline-dark btn-floating m-1" role="button" rel="nofollow" target="_blank">
-                <i class="fab fa-linkedin"></i>
-            </a>
-            <a href="https://github.com/toNy5oo?tab=repositories" class="btn btn-outline-dark btn-floating m-1" role="button" rel="nofollow" target="_blank">
-                <i class="fab fa-github"></i>
-            </a>
+    <section class="section" id="about">
+      <div class="section-inner">
+        <h2 class="section-title"><span class="section-number">01.</span> About</h2>
+        <div class="about-grid">
+          <div class="about-text fade-in">
+            <p>
+              I'm a Full-Stack Developer based in Augsburg, Germany, with over 5 years of
+              professional experience building web applications. Currently working as a
+              Solutions Engineer at <strong>XBP Europe</strong>, I focus on creating
+              scalable, user-centric solutions using modern technologies.
+            </p>
+            <p>
+              My journey started in Java development, evolved through the gastronomy industry
+              where I honed my people skills, and landed back in tech — now specializing in
+              the JavaScript/TypeScript ecosystem with React, Node.js, and cloud-native tools.
+            </p>
+            <p>
+              When I'm not coding, I'm exploring new tech, contributing to open source,
+              or finding ways to bridge the gap between business and engineering.
+            </p>
+            <div class="about-info">
+              <div class="about-info-item">
+                <span class="about-info-label">Location</span>
+                <span class="about-info-value">Augsburg, Germany</span>
+              </div>
+              <div class="about-info-item">
+                <span class="about-info-label">Languages</span>
+                <span class="about-info-value">Italian (native) · English · Spanish · German</span>
+              </div>
+              <div class="about-info-item">
+                <span class="about-info-label">Focus</span>
+                <span class="about-info-value">Full-Stack · Cloud · DX</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-image fade-in">
+            <div class="about-image-frame">
+              <img src="./img/selfie.jpg" alt="Ciro Bozza">
+            </div>
+          </div>
         </div>
+      </div>
+    </section>
 
-    </footer>
+    <section class="section" id="experience">
+      <div class="section-inner">
+        <h2 class="section-title"><span class="section-number">02.</span> Experience</h2>
+        <div class="timeline">
+          <div class="timeline-item fade-in">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-period">Jun 2026 – Present</div>
+              <h3 class="timeline-role">Solutions Engineer</h3>
+              <p class="timeline-company">XBP Europe</p>
+              <p class="timeline-desc">Delivering end-to-end solutions for enterprise clients, bridging business requirements with technical implementation across the full stack.</p>
+              <div class="timeline-tech">
+                <span>React</span><span>Node.js</span><span>TypeScript</span><span>Cloud</span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item fade-in">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-period">Jun 2024 – May 2026</div>
+              <h3 class="timeline-role">IT Berater</h3>
+              <p class="timeline-company">SONNTAG IT Solutions GmbH & Co. KG</p>
+              <p class="timeline-desc">Provided IT consultancy and built tailored web solutions for enterprise clients across various industries.</p>
+            </div>
+          </div>
+          <div class="timeline-item fade-in">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-period">Nov 2022 – Oct 2023</div>
+              <h3 class="timeline-role">Full Stack Engineer</h3>
+              <p class="timeline-company">Incedo Services GmbH</p>
+              <p class="timeline-desc">Built a talent search platform using React, NestJS, PostgreSQL, Docker & Kubernetes. Implemented CI/CD pipelines and automated testing.</p>
+              <div class="timeline-tech">
+                <span>React</span><span>NestJS</span><span>PostgreSQL</span><span>Docker</span><span>Kubernetes</span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item fade-in">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-period">Jun 2022 – Oct 2022</div>
+              <h3 class="timeline-role">Full Stack Web Developer</h3>
+              <p class="timeline-company">Contract · Berlin</p>
+              <p class="timeline-desc">Developed a digital club management application with React, Node.js, and IndexedDB — handling table booking, promotions, and staff scheduling.</p>
+              <div class="timeline-tech">
+                <span>React</span><span>Node.js</span><span>Ant Design</span><span>IndexedDB</span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item fade-in">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-period">May 2008 – Jan 2010</div>
+              <h3 class="timeline-role">Software Engineer</h3>
+              <p class="timeline-company">Zeropiu Srl · Rome, Italy</p>
+              <p class="timeline-desc">Developed enterprise Java applications for business automation, integrating with third-party APIs and legacy systems.</p>
+              <div class="timeline-tech">
+                <span>Java</span><span>SQL</span><span>API Integration</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-education fade-in">
+          <h3>Education</h3>
+          <p><strong>Full Stack Web Developer</strong> — CareerFoundry (2022)</p>
+        </div>
+      </div>
+    </section>
 
-    <!--Footer-->
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
-    <script src="./js/mdb.min.js"></script>
-    <script src="./js/script.js" type="module"></script>
+    <section class="section" id="projects">
+      <div class="section-inner">
+        <h2 class="section-title"><span class="section-number">03.</span> Projects</h2>
+        <div class="projects-grid">
+          <div class="project-card fade-in">
+            <div class="project-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+            </div>
+            <h3 class="project-title">Talent Search Platform</h3>
+            <p class="project-desc">Built a full-stack recruiting tool enabling users to launch targeted talent campaigns, automate daily candidate outreach, and track progress through visual analytics. Features automated follow-ups and campaign management.</p>
+            <div class="project-tech">
+              <span>React</span><span>NestJS</span><span>PostgreSQL</span><span>Docker</span><span>Kubernetes</span><span>Playwright</span>
+            </div>
+            <div class="project-card-back">
+              <span class="project-link">Built at Incedo Services GmbH</span>
+            </div>
+          </div>
+          <div class="project-card fade-in">
+            <div class="project-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 7v10c0 2 1 3 3 3h10c2 0 3-1 3-3V7c0-2-1-3-3-3H7C5 4 4 5 4 7z"/><path d="M16 2v4M8 2v4M4 10h16"/></svg>
+            </div>
+            <h3 class="project-title">Club Management System</h3>
+            <p class="project-desc">Developed a digital management application for a Berlin venue handling table rental tracking, pricing with weekly promotions, member consumption records, and an interactive shift calendar on a 3-month cycle.</p>
+            <div class="project-tech">
+              <span>React</span><span>Node.js</span><span>Ant Design</span><span>IndexedDB</span>
+            </div>
+            <div class="project-card-back">
+              <span class="project-link">Contract · Berlin</span>
+            </div>
+          </div>
+          <div class="project-card fade-in">
+            <div class="project-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"/></svg>
+            </div>
+            <h3 class="project-title">Enterprise Java Applications</h3>
+            <p class="project-desc">Developed robust Java-based business applications for enterprise clients across multiple industries, integrating with third-party APIs and legacy systems to drive business process automation.</p>
+            <div class="project-tech">
+              <span>Java</span><span>SQL</span><span>API Integration</span><span>Enterprise</span>
+            </div>
+            <div class="project-card-back">
+              <span class="project-link">Built at Zeropiu Srl</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-inner">
+        <h2 class="section-title"><span class="section-number">04.</span> Skills</h2>
+        <div class="skills-grid">
+          <div class="skills-category fade-in">
+            <h3>Frontend</h3>
+            <div class="skills-tags">
+              <span>React</span><span>TypeScript</span><span>Next.js</span><span>JavaScript</span><span>HTML/CSS</span><span>Tailwind</span><span>Ant Design</span>
+            </div>
+          </div>
+          <div class="skills-category fade-in">
+            <h3>Backend</h3>
+            <div class="skills-tags">
+              <span>Node.js</span><span>NestJS</span><span>Express</span><span>Java</span><span>REST APIs</span><span>Playwright</span>
+            </div>
+          </div>
+          <div class="skills-category fade-in">
+            <h3>DevOps & Data</h3>
+            <div class="skills-tags">
+              <span>PostgreSQL</span><span>MongoDB</span><span>Docker</span><span>Kubernetes</span><span>GitLab CI</span><span>Git</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="section-inner">
+        <h2 class="section-title"><span class="section-number">05.</span> Contact</h2>
+        <div class="contact-content fade-in">
+          <p class="contact-text">
+            I'm currently open to new opportunities and always happy to connect.
+            Whether you have a project in mind, a job offer, or just want to say hi —
+            my inbox is always open.
+          </p>
+          <div class="contact-success" id="contactSuccess" hidden>
+            <p>Message sent successfully! I'll get back to you soon.</p>
+            <button class="btn btn-outline" id="newMessageBtn">Send another</button>
+          </div>
+          <form class="contact-form" id="contactForm">
+            <input type="hidden" name="contact_number">
+            <div class="form-group">
+              <input type="text" id="name" name="user_name" placeholder=" " required>
+              <label for="name">Name</label>
+            </div>
+            <div class="form-group">
+              <input type="email" id="email" name="user_email" placeholder=" " required>
+              <label for="email">Email</label>
+            </div>
+            <div class="form-group">
+              <textarea id="message" name="message" rows="5" placeholder=" " required></textarea>
+              <label for="message">Message</label>
+            </div>
+            <button type="submit" class="btn btn-primary" id="sendBtn">
+              Send message
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Designed & built by Ciro Bozza &copy; 2026</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+  <script src="./js/script.js"></script>
 </body>
-
 </html>
